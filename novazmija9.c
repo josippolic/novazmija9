@@ -43,7 +43,7 @@ int soundOn = 1;
 time_t startTime;
 char playerName[100] = "";
 
-const char* SCORE_PATH = "C:\\Users\\Dark Prince\\source\\repos\\novazmija9\\x64\\Debug\\score.txt";
+const char* SCORE_PATH = "C:\\Users\\Dark Prince\\source\\repos\\novazmija9\\x64\\Debug\\score.txt";/*zamijeniti sa svojom putanjom za spremanje*/
 
 /* ================= CONSOLE ================= */
 void gotoxy(int x, int y) {
